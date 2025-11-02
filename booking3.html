@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hela Elite Driving School</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <header>
+        <h1> Hela Elite Driving School</h1>
+        <p>Book your first lesson and start your journey!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index3.html" target="_blank">Home</a></li>
+            <li><a href="packages3.html" target="_blank">Packages</a></li>
+            <li><a href="booking3.html" target="_blank">Booking</a></li>
+
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h2 style="text-align: center;">Enrollment and Booking Form</h2>
+        
+        <div class="form-card">
+            <!-- Form submission now calls validateAndConfirm from java1.js -->
+            <form id="bookingForm" onsubmit="return validateAndConfirm(event);">
+                
+                <h3>Personal & Package Details</h3>
+
+                <div class="form-group">
+                    <label for="firstName">First Name:</label>
+                    <input type="text" id="firstName" name="firstName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Last Name:</label>
+                    <input type="text" id="lastName" name="lastName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="packageSelect">Choose Your Package:</label>
+                    <select id="packageSelect" name="packageSelect" required>
+                        
+                        <option value="">-- Select a Package --</option>
+                        <option value="Basic">Basic Beginner (40 Hours)</option>
+                        <option value="Silver">Silver Standard (30 Hours)</option>
+                        <option value="Gold">Gold Intensive (20 Hours)</option>
+                    </select>
+                </div>
+
+                <!-- Price Display -->
+                <div class="form-group">
+                    <label>Package Price:</label>
+                    <div id="priceView" style="font-size: 1.2em; color: #004d99; font-weight: bold; padding: 10px; border: 1px dashed #ccc; border-radius: 5px;">
+                        Please select a package.
+                    </div>
+                </div> 
+
+
+                <h3>Payment Details</h3>
+
+                <div class="form-group">
+                    <label for="creditCard">Credit Card Number:</label>
+                    <input type="text" id="creditCard" name="creditCard" pattern="\d{16}" maxlength="16" required title="Must be 16 digits">
+                </div>
+                
+                <div class="form-group">
+                    <label>Expiration / CVV:</label>
+                    <div class="credit-card-group">
+                        <input type="text" id="mm" name="mm" pattern="\d{2}" maxlength="2" placeholder="MM" required title="Month (MM)">
+                        <input type="text" id="yy" name="yy" pattern="\d{2}" maxlength="2" placeholder="YY" required title="Year (YY)">
+                        <input type="text" id="cvv" name="cvv" pattern="\d{3,4}" maxlength="4" placeholder="CVV" required title="3 or 4 digits">
+                    </div>
+                </div>
+
+                <button type="submit">Complete Booking</button>
+
+
+
+                <!--confirmation message-->
+                <div id="messageBox" class="success"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Link the JavaScript file -->
+    <script src="java2.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Hela Elite Driving School</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+    <header>
+        <h1>Hela Elite Driving School</h1>
+        <p>Choose the course that fits your journey!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index3.html" target="_blank">Home</a></li>
+            <li><a href="packages3.html" target="_blank">Packages</a></li>
+            <li><a href="booking3.html" target="_blank">Booking</a></li>
+        </ul>
+    </nav>
+
+
+    <div class="container">
+        <h2 style="text-align: center; color: #004d99; margin-bottom: 30px;">
+            Our Driving License Packages
+        </h2>
+
+        <div class="package-grid">
+
+            <!-- Package 1: Basic Beginner -->
+            <div class="package-card">
+                <img src="basic.jpeg" alt="Basic package illustration">
+                <div class="package-content">
+                    <h3>Basic Beginner</h3>
+                    <p>Ideal for new drivers with no prior experience. Covers all necessary road and parking skills, preparing you thoroughly for the RTA test.</p>
+                    <ul>
+                        <li>40 Hours Classroom & Practical Training</li>
+                        <li>Full RTA Documentation Support</li>
+                        <li>Flexible Scheduling</li>
+                    </ul>
+                    <div class="price">AED 6,500</div>
+                    <a href="booking3.html?package=Basic"
+                       class="cta-button"
+                       onclick="rememberPackage('Basic')">Book Now</a>
+                </div>
+            </div>
+
+            <!-- Package 2: Silver Standard -->
+            <div class="package-card">
+                <img src="silver.jpeg" alt="Silver package illustration">
+                <div class="package-content">
+                    <h3>Silver Standard</h3>
+                    <p>A balanced option for those with minimal driving exposure or previous licenses that have expired. More focus on challenging maneuvers.</p>
+                    <ul>
+                        <li>30 Hours Practical Training</li>
+                        <li>Dedicated Personal Instructor</li>
+                        <li>Priority Scheduling</li>
+                    </ul>
+                    <div class="price">AED 5,000</div>
+                    <a href="booking3.html?package=Silver"
+                       class="cta-button"
+                       onclick="rememberPackage('Silver')">Book Now</a>
+                </div>
+            </div>
+
+            <!-- Package 3: Gold Intensive -->
+            <div class="package-card">
+                <img src="gold.jpeg" alt="Gold package illustration">
+                <div class="package-content">
+                    <h3>Gold Intensive</h3>
+                    <p>The fastest route for experienced drivers who require minimum mandatory hours. Focuses primarily on test preparation and refinement.</p>
+                    <ul>
+                        <li>20 Hours Intensive Practical Training</li>
+                        <li>Express Service & Fast-track Test Slots</li>
+                        <li>VIP Pickup/Drop-off Service</li>
+                    </ul>
+                    <div class="price">AED 3,800</div>
+                    <a href="booking3.html?package=Gold"
+                       class="cta-button"
+                       onclick="rememberPackage('Gold')">Book Now</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JavaScript connection -->
+    <script src="script.js"></script>
+</body>
+</html>
+
